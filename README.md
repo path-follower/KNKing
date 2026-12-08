@@ -3,4 +3,4 @@
 + no ai used
 + only my brain used
 + cool comments about what i learned from this
-+ that's it, ig
++ that's it, peaceout
