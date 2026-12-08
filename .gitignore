@@ -1,0 +1,5 @@
+# will ignore all .pdf files
+#*.pdf
+
+# will ignore only the king.pdf
+king.pdf
