@@ -1,0 +1,4 @@
+if i did %5d (positive), gap is added 'before', "positive"
+if i did %-5d (negative), gap is added 'later', "negative"
+if i did %5.3d (point in integer), "total 5 spaces, minimum 3 characters" [so, 40 is shown as --040, if - is spaces]
+but if i did %5.3f (point in float), "total 5 spaces, and 3 characters after decimal"
