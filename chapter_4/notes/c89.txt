@@ -1,0 +1,9 @@
+the basic logic is this :- 
+-------------------------
+
+whenever a minus sign is present, the c89 compiler does rounding up or down.
+8/5 (no rounding off)
+-8/5, 8/-5, -8/-5 (round off to above and below {basically can give 2 answers})
+
+-------------------------
+but for c99, the result gets trunckated - no matter what the sign is !
