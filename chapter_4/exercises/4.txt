@@ -1,0 +1,2 @@
+the c99 doesn't round up or down,
+it directly truncates the 'after decimal' portion
