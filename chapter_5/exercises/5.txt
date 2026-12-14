@@ -1,0 +1,2 @@
+yes it's legal
+outputs : 0 is b/w 1 and 10
