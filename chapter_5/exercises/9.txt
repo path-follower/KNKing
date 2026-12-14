@@ -1,0 +1,6 @@
+there is no equal to signs, so if the
+score is is equal to 60, it gets 
+shifted to D
+THIS IS WRONG
+they both are equal, looking closely
+in both, 60 marks is getting D
