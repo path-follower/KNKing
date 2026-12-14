@@ -1,0 +1,6 @@
+i believe ++i is equals to i += 1,
+because the increment is immediate.
+
+i++ feels as if it has 2 steps,
+one is "i" itself for the current statement, 
+other is "i += 1" for the next statement.
