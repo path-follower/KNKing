@@ -15,7 +15,7 @@ int main(){
 			  break;
 		case 912: printf("Savannah\n");
 			  break;
-		default:  printf("pls enter proper code.\n");
+		default:  printf("Area code not recognised.\n");
 	}
 	return 0;
 }
