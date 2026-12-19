@@ -1,0 +1,3 @@
+for (n = 0; d*d > 0; n++)
+if (n % d*d == 0)
+break;
