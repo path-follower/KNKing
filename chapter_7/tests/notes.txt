@@ -1,0 +1,10 @@
+char notes
+1. c treats chars as small integers (converting a char from small to big is a great example).
+2. to get input and output of char, use scanf and printf with %c identifier.
+3. another way is to use getchar() and putchar() function.
+4. you can use getchar and putchar inside expressions '()', as they both return a value.
+5. don't mix up scanf and getchar in the same program. getchar gets the leftovers of scanf.
+
+type conversion notes
+1. implicit and explicit conversions. 
+2. 
