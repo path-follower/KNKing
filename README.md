@@ -1,4 +1,4 @@
-# Handwritten answers to some questions of KN king book called "C programming mordern approach 2nd edition"
+# Handwritten answers to all the questions of KN king book called "C programming mordern approach 2nd edition"
 
 + no ai used
 + only my brain used
