@@ -1,0 +1,5 @@
+a. n wrong [an E makes the starting 0 as not octal but a floating pt num, it's allowed]
+b. y
+c. y wrong [there shall never be a number greater than 8 in an octal number]
+d. n
+e. y

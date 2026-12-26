@@ -1,0 +1,7 @@
+t
+t wrong (f)
+t
+f wrong (t)
+short, long, signed, unsigned are for the int family
+long is the 'vibhishan', he is with the float family
+float, double, long double is with the float family
