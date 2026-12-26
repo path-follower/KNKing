@@ -3,3 +3,4 @@
 
 # will ignore only the king.pdf
 king.pdf
+*.json
