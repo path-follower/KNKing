@@ -1,0 +1,4 @@
+d = i + f
+first i turns to float,
+then the whole rhs is float,
+d = f, the float turns to double
