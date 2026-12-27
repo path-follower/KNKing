@@ -1,0 +1,6 @@
+a. int, -3 
+c. float, 6.5
+e. double, 1.000000000....
+b. long, 7
+d. double, 3.75
+f. int, 6

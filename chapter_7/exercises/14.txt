@@ -1,0 +1,4 @@
+(int)float
+converts float to int
+converts big to small => making posiibility of losing 'information'
+
