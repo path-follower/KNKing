@@ -5,18 +5,17 @@ int main(){
 	int box1; int box2; int exp; int value;
 	scanf("%d", &box1);
 	do {
-		exp = getchar();
+		scanf("%c", &exp);
+		if (exp == '\n')break;
 		scanf("%d", &box2);
-//see		if ((box2 != '\n')&&(exp != '\n')) {
 			switch (exp) {
 				case '+' : value = box1 + box2; break;
 				case '-' : value = box1 - box2; break;
 				case '*' : value = box1 * box2; break;
 				case '/' : value = box1 / box2; break;
 			}
-		}
-		else break;
 		box1 = value;
-//see	} while ((box2 != '\n')&&(exp != '\n'));
+	} while (1);
+	printf("the ans is %d\n", value);
 	return 0;
 }
